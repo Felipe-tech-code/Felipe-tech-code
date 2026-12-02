@@ -50,16 +50,6 @@ I'm a **Data Analyst moving into Data Engineering**. The way I'm making that mov
 
 ---
 
-### 📂 Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [**legal-data-platform-demo**](https://github.com/YOUR-USER/REPO) | Public version of the firm's warehouse using **synthetic data**: medallion layers, entity resolution and business marts | Python · SQL · BigQuery |
-| [**meta-ads-pipeline**](https://github.com/YOUR-USER/REPO) | Pulls Meta Ads data and turns it into automated marketing reports | Python · Meta Marketing API |
-| *coming soon* | | |
-
----
-
 ### 🛠️ Tech Stack
 
 **Languages:** &nbsp;
